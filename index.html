@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Berly Pinonggan | Developer</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+:root{
+    --bg:#0b0f1a;
+    --card:rgba(255,255,255,0.05);
+    --accent1:#00f5ff;
+    --accent2:#7c3aed;
+    --accent3:#ff00c8;
+    --text:#e2e8f0;
+    --muted:#94a3b8;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Outfit',sans-serif;
+}
+
+body{
+    background:radial-gradient(circle at top left,#111827,#0b0f1a 70%);
+    color:var(--text);
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    text-align:center;
+    min-height:100vh;
+    overflow-x:hidden;
+}
+
+/* ANIMATED GLOW BACKGROUND */
+body::before{
+    content:"";
+    position:fixed;
+    width:600px;
+    height:600px;
+    background:radial-gradient(circle,var(--accent1),transparent 70%);
+    top:-200px;
+    left:-200px;
+    filter:blur(150px);
+    opacity:0.4;
+    animation:moveGlow 12s infinite alternate ease-in-out;
+    z-index:-1;
+}
+
+@keyframes moveGlow{
+    from{transform:translate(0,0);}
+    to{transform:translate(200px,150px);}
+}
+
+/* HEADER */
+header{
+    padding:120px 20px 60px;
+}
+
+header h1{
+    font-size:60px;
+    font-weight:800;
+    background:linear-gradient(
+        90deg,
+        var(--accent1),
+        var(--accent2),
+        var(--accent3),
+        var(--accent1)
+    );
+    background-size:300%;
+    -webkit-background-clip:text;
+    -webkit-text-fill-color:transparent;
+    animation:gradientMove 6s linear infinite;
+    text-shadow:0 0 20px rgba(0,245,255,0.6);
+}
+
+@keyframes gradientMove{
+    0%{background-position:0%;}
+    100%{background-position:300%;}
+}
+
+header p{
+    margin-top:15px;
+    color:var(--muted);
+    font-size:18px;
+}
+
+/* MAIN CONTAINER CENTERED */
+.container{
+    width:90%;
+    max-width:800px;
+    margin:auto;
+}
+
+/* SECTION */
+.section{
+    margin:80px 0;
+}
+
+.section h2{
+    font-size:26px;
+    margin-bottom:30px;
+    position:relative;
+}
+
+.section h2::after{
+    content:"";
+    display:block;
+    width:60px;
+    height:3px;
+    margin:10px auto 0;
+    background:linear-gradient(90deg,var(--accent1),var(--accent2));
+}
+
+/* CARD */
+.card{
+    background:var(--card);
+    backdrop-filter:blur(15px);
+    padding:30px;
+    border-radius:18px;
+    margin-bottom:25px;
+    border:1px solid rgba(255,255,255,0.08);
+    transition:0.4s ease;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+    box-shadow:0 0 30px rgba(0,245,255,0.4);
+}
+
+/* SKILLS */
+.skills{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:15px;
+}
+
+.skill{
+    padding:12px 22px;
+    border-radius:30px;
+    border:1px solid var(--accent1);
+    color:var(--accent1);
+    transition:0.3s;
+}
+
+.skill:hover{
+    background:var(--accent1);
+    color:#000;
+    box-shadow:0 0 20px var(--accent1);
+}
+
+/* CONTACT */
+.contact p{
+    margin-bottom:10px;
+    color:var(--muted);
+}
+
+footer{
+    margin:60px 0;
+    color:var(--muted);
+    font-size:14px;
+}
+
+/* SCROLL ANIMATION */
+.fade{
+    opacity:0;
+    transform:translateY(40px);
+    transition:0.8s ease;
+}
+.fade.show{
+    opacity:1;
+    transform:translateY(0);
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Berly Pinonggan</h1>
+    <p>WordPress Front-End Developer | Amazon SEO Specialist</p>
+</header>
+
+<div class="container">
+
+<section class="section fade">
+<h2>Profile</h2>
+<div class="card">
+Detail-oriented WordPress Front-End Developer and Amazon Product Lister with over 2 years of experience in website development and e-commerce support. Specialized in Divi, Elementor, and SEO-optimized Amazon listings.
+</div>
+</section>
+
+<section class="section fade">
+<h2>Work Experience</h2>
+
+<div class="card">
+<h3>Front-End Developer (WordPress)</h3>
+<p><small>2023 – 2024</small></p>
+<p>Built responsive websites using Divi & Elementor, optimized layouts, and delivered projects directly to clients.</p>
+</div>
+
+<div class="card">
+<h3>Amazon Product Lister</h3>
+<p><small>2022 – 2023</small></p>
+<p>Created SEO-optimized listings, conducted keyword research, and managed product variations & pricing updates.</p>
+</div>
+
+</section>
+
+<section class="section fade">
+<h2>Skills</h2>
+<div class="skills">
+<div class="skill">WordPress</div>
+<div class="skill">Divi</div>
+<div class="skill">Elementor</div>
+<div class="skill">Amazon SEO</div>
+<div class="skill">Keyword Research</div>
+<div class="skill">UI Design</div>
+</div>
+</section>
+
+<section class="section contact fade">
+<h2>Contact</h2>
+<div class="card">
+<p><strong>Phone:</strong> +63 965 570 7503</p>
+<p><strong>Email:</strong> berlypinonggan719@gmail.com</p>
+<p><strong>Location:</strong> Iligan City, Philippines</p>
+</div>
+</section>
+
+</div>
+
+<footer>
+© 2026 Berly Pinonggan
+</footer>
+
+<script>
+const faders = document.querySelectorAll('.fade');
+
+window.addEventListener('scroll',()=>{
+    const trigger = window.innerHeight * 0.85;
+    faders.forEach(el=>{
+        if(el.getBoundingClientRect().top < trigger){
+            el.classList.add('show');
+        }
+    });
+});
+</script>
+
+</body>
+</html>
